@@ -1,0 +1,117 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+     box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    background-image: url("/src/fotos/fundo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e0e0e0;
+    height: 100px;
+    padding: 0 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-left {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.header-left img {
+    width: 80px;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.menu img {
+    height: 30px;
+}
+
+/* MAIN */
+main {
+    margin-top: 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TITULO */
+.titulo-login {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* CARD */
+.card {
+    width: 510px;
+    height: 450px;
+    background-color: white;
+    border-radius: 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* CAMPOS */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.campo p {
+    font-size: 20px;
+}
+
+/* INPUT */
+.input1 {
+    width: 350px;
+    height: 45px;
+    border-radius: 20px;
+    padding: 10px;
+    border: 2px solid #000050;
+    font-size: 18px;
+}
+
+/* BUTTON */
+.button {
+    width: 150px;
+    height: 42px;
+    background-color: #234691;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 18px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
