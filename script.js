@@ -6,7 +6,7 @@ async function realizarlogin() {
     const email = campoEmail.value;
     const senha = campoSenha.value;
 
-    const url = 'https://localhost:7196/api/login';
+    const url = 'https://localhost:7196/scalar/';
 
     try {
         const resposta = await fetch(url, {
@@ -20,12 +20,16 @@ async function realizarlogin() {
         if (resposta.ok) {
             const dados = await resposta.json();
             console.log('Login realizado com sucesso!', dados);
+
+            // 🔥 Redireciona
+            window.location.href = 'home.html';
+
         } else {
-            console.error('E-mail ou senha errados.');
+            alert('E-mail ou senha errados.');
         }
     } catch (erro) {
-        console.error('O servidor está desligado ou o endereço está errado!');
+        alert('O servidor está desligado ou o endereço está errado!');
     }
-};
+}
 
- 
+btnLogin.addEventListener('click', realizarlogin);

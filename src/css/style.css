@@ -199,4 +199,15 @@ hr {
     footer {
         text-align: center;
     }
+
+  .card {
+    background-color: white;
+    height: 200px;
+    width: 200px;
+    margin: 50px auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
+}
+
+
